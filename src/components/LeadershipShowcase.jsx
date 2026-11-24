@@ -83,7 +83,7 @@ export default function LeadershipShowcase({ linkToLeadership = true, fullPage =
                 key={member.name}
                 member={member}
                 linkToLeadership={linkToLeadership}
-                showDetails={!fullPage}
+                showDetails
                 index={index}
               />
             ))}
@@ -94,7 +94,7 @@ export default function LeadershipShowcase({ linkToLeadership = true, fullPage =
                 key={member.name}
                 member={member}
                 linkToLeadership={linkToLeadership}
-                showDetails={!fullPage}
+                showDetails
                 index={index + 2}
               />
             ))}

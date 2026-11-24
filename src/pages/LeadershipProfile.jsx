@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
-import { SITE } from '../config/site';
+import { SITE, TEAM } from '../config/site';
+import { img } from '../config/images';
 import CinematicPageHero from '../components/cinematic/CinematicPageHero';
 
 const introduction = 'நமது ஞானரிஷி ஏ. எஸ். இராதாகிருஷ்ணன் அவர்களின் வாழ்க்கையைப் பற்றி சில கருத்துகளைப் பகிர்ந்து கொள்ள விரும்புகிறேன். இந்தக் கருத்துகள் அனைத்தும் அவர் முன்னதாக என்னிடம் பகிர்ந்து கொண்ட தகவல்களின் அடிப்படையிலானவை.';
@@ -72,6 +73,8 @@ const timeline = [
 ];
 
 export default function LeadershipProfile() {
+  const leader = TEAM.find((member) => member.name === 'Gnana Rishi A S Rathakrishnan');
+
   return (
     <>
       <Helmet>
@@ -88,7 +91,14 @@ export default function LeadershipProfile() {
       <div className="vx-page-content">
         <section className="vx-section vx-section--soft vx-leader-profile">
           <div className="vx-container">
-            <article className="vx-leader-profile__content" lang="ta">
+            <div className="vx-leader-profile__layout">
+              <aside className="vx-leader-profile__portrait-wrap">
+                <figure className="vx-leader-profile__portrait">
+                  <img src={img(leader.portrait || leader.image)} alt="Gnana Rishi A S Rathakrishnan" />
+                  <figcaption>Gnana Rishi A S Rathakrishnan</figcaption>
+                </figure>
+              </aside>
+              <article className="vx-leader-profile__content" lang="ta">
               <p className="vx-leader-profile__greeting">வாழ்க வளமுடன்.</p>
               <h2 className="vx-leader-profile__title">
                 ஞானரிஷி ஏ. எஸ். இராதாகிருஷ்ணன் அவர்களின் வாழ்க்கை
@@ -102,7 +112,8 @@ export default function LeadershipProfile() {
                   </li>
                 ))}
               </ol>
-            </article>
+              </article>
+            </div>
           </div>
         </section>
       </div>
