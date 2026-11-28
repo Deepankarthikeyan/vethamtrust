@@ -3,7 +3,7 @@ import { SITE, TEAM, BANNERS } from './site';
 import { HOME_BLOG_POSTS } from './blog';
 import { UPCOMING_EVENTS, PAST_EVENTS } from './events';
 
-export const PHILOSOPHY_QUOTE = 'Peace begins within.';
+export const PHILOSOPHY_QUOTE = 'World Peace through Individual Peace';
 
 export const PHILOSOPHY = {
   eyebrow: 'Core Teaching',
@@ -23,7 +23,7 @@ export const PHILOSOPHY = {
       text: 'When inner calm grows, families, communities, and nature feel the ripple of World Peace through Individual Peace.',
     },
   ],
-  ribbon: SITE.tagline,
+  ribbon: 'A peaceful world begins with one peaceful person.',
 };
 
 export const ABOUT_CHAPTERS = [

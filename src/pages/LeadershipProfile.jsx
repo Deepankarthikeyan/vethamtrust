@@ -94,7 +94,7 @@ export default function LeadershipProfile() {
             <div className="vx-leader-profile__layout">
               <aside className="vx-leader-profile__portrait-wrap">
                 <figure className="vx-leader-profile__portrait">
-                  <img src={img(leader.portrait || leader.image)} alt="Gnana Rishi A S Rathakrishnan" />
+                  <img src={img('portraitPresident')} alt="Gnana Rishi A S Rathakrishnan" />
                   <figcaption>Gnana Rishi A S Rathakrishnan</figcaption>
                 </figure>
               </aside>

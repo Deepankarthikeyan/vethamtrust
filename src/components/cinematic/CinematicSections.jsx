@@ -109,9 +109,9 @@ export function PhilosophySection() {
           <div className="vx-philosophy__detail">
             <p className="vx-philosophy__lede">{PHILOSOPHY.lede}</p>
             <ul className="vx-philosophy__pillars">
-              {PHILOSOPHY.pillars.map((pillar) => (
+              {PHILOSOPHY.pillars.map((pillar, index) => (
                 <li key={pillar.title} className="vx-philosophy__pillar">
-                  <span className="vx-philosophy__pillar-mark" aria-hidden="true" />
+                  <span className="vx-philosophy__pillar-mark" aria-hidden="true">0{index + 1}</span>
                   <div>
                     <h3 className="vx-philosophy__pillar-title">{pillar.title}</h3>
                     <p className="vx-philosophy__pillar-text">{pillar.text}</p>

@@ -1276,6 +1276,121 @@ body.vx-home .vx-container > div[style*="marginBottom"] {
   color: var(--vx-text);
 }
 
+/* Core teaching: a bold principle followed by three practical steps. */
+.vx-philosophy {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 8% 50%, rgba(196, 151, 71, 0.12), transparent 38%),
+    linear-gradient(135deg, var(--vx-bg-soft), var(--vx-bg) 62%);
+}
+
+.vx-philosophy__head {
+  max-width: none;
+  text-align: left;
+  border-bottom: 1px solid var(--vx-border);
+  padding-bottom: clamp(18px, 2.5vw, 28px);
+}
+
+.vx-philosophy__ribbon {
+  font-family: var(--vx-font-body);
+  font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+  letter-spacing: 0.01em;
+  color: var(--vx-text-dim);
+}
+
+.vx-philosophy__grid {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: center;
+}
+
+.vx-philosophy__quote-wrap {
+  padding: clamp(30px, 5vw, 58px) clamp(20px, 3vw, 34px);
+  border: 1px solid var(--vx-border);
+  border-radius: 4px 72px 4px 72px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.82), rgba(255,255,255,0.28));
+  box-shadow: 0 24px 70px rgba(26, 26, 26, 0.07);
+}
+
+.vx-philosophy__quote-wrap::before {
+  left: 0;
+  top: 16%;
+  bottom: 16%;
+  width: 4px;
+}
+
+.vx-philosophy__quote {
+  max-width: 11ch;
+  padding-left: clamp(16px, 2vw, 24px);
+  font-size: clamp(2.6rem, 6.5vw, 5.25rem);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+.vx-philosophy__quote span {
+  color: var(--vx-heading);
+  opacity: 0.72;
+}
+
+.vx-philosophy__quote span:nth-child(3) {
+  color: var(--vx-primary);
+  font-style: italic;
+}
+
+.vx-philosophy__detail {
+  padding-top: 0;
+}
+
+.vx-philosophy__lede {
+  max-width: 42rem;
+  margin-bottom: clamp(22px, 3vw, 32px);
+  font-size: clamp(1rem, 1.45vw, 1.14rem);
+}
+
+.vx-philosophy__pillars {
+  gap: 12px;
+}
+
+.vx-philosophy__pillar {
+  grid-template-columns: 42px 1fr;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 4px 22px 4px 22px;
+  box-shadow: none;
+  transition: transform 220ms ease, border-color 220ms ease, background 220ms ease;
+}
+
+.vx-philosophy__pillar:hover {
+  transform: translateX(5px);
+  border-color: var(--vx-primary);
+  background: rgba(255,255,255,0.9);
+}
+
+.vx-philosophy__pillar-mark {
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--vx-primary);
+  background: var(--vx-gold-soft);
+  box-shadow: none;
+  color: var(--vx-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 768px) {
+  .vx-philosophy__head { text-align: center; }
+  .vx-philosophy__grid { grid-template-columns: 1fr; gap: 24px; }
+  .vx-philosophy__quote-wrap { padding: 32px 20px; border-radius: 4px 42px 4px 42px; }
+  .vx-philosophy__quote { max-width: 10ch; margin: 0 auto; text-align: left; }
+  .vx-philosophy__quote-wrap::before { left: 0; top: 18%; bottom: 18%; width: 4px; height: auto; transform: none; }
+  .vx-philosophy__lede { text-align: left; }
+}
+
 @media (min-width: 769px) {
   .vx-philosophy__grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
