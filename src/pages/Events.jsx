@@ -15,7 +15,7 @@ export default function Events() {
       <Helmet>
         <title>Events – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Events" crumbs={['Events']} />
+      <CinematicPageHero title="Events" crumbs={['Events']} imageKey="eventsPageBanner" />
 
       <div className="vx-page-content">
       <section className="vetham-events-section sec-pad">

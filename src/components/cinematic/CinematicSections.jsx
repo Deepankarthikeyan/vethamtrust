@@ -18,6 +18,7 @@ import {
   SCROLL_QUOTES,
 } from '../../config/cinematic';
 import { SITE, leaderDisplayName } from '../../config/site';
+import { img } from '../../config/images';
 import MagneticButton from './MagneticButton';
 
 export function HeroSection() {
@@ -374,7 +375,7 @@ export function QuoteTypographySection() {
       className="vx-quote-scroll"
       data-vx-section="8"
       ref={ref}
-      style={{ backgroundImage: `url(${HERO.image})` }}
+      style={{ backgroundImage: `url(${img('quoteBackground')})` }}
     >
       <p className="vx-quote-scroll__text">&ldquo;{SCROLL_QUOTES[index]}&rdquo;</p>
     </section>

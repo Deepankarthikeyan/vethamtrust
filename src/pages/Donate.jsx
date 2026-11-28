@@ -10,7 +10,7 @@ export default function Donate() {
       <Helmet>
         <title>Donate – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Donate" crumbs={['Donate']} />
+      <CinematicPageHero title="Donate" crumbs={['Donate']} imageKey="donatePageBanner" />
 
       <div className="vx-page-content">
       <section className="donate-section sec-pad centred">

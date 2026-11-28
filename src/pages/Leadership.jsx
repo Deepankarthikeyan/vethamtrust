@@ -9,7 +9,7 @@ export default function Leadership() {
       <Helmet>
         <title>Leadership – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Leadership" crumbs={['Leadership']} />
+      <CinematicPageHero title="Leadership" crumbs={['Leadership']} imageKey="leadershipPageBanner" />
       <div className="vx-page-content">
         <LeadershipShowcase linkToLeadership={false} fullPage />
       </div>

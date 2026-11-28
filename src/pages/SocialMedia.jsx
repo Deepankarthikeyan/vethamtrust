@@ -31,7 +31,7 @@ export default function SocialMedia() {
       <Helmet>
         <title>Social Media & Gallery – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Social Media" crumbs={['Social Media']} />
+      <CinematicPageHero title="Social Media" crumbs={['Social Media']} imageKey="socialPageBanner" />
 
       <div className="vx-page-content">
         <section className="sec-pad bg-color-1 vx-gallery-section vx-gallery-section--spirit">

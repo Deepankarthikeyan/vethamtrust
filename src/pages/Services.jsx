@@ -37,7 +37,7 @@ export default function Services() {
       <Helmet>
         <title>All Services – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="All Services" crumbs={['All Services']} />
+      <CinematicPageHero title="All Services" crumbs={['All Services']} imageKey="servicesPageBanner" />
 
       <div className="vx-page-content">
       <section className="sidebar-page-container vetham-services-section">

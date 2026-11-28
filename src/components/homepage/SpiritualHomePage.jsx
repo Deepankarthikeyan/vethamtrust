@@ -80,7 +80,7 @@ export default function SpiritualHomePage({ showAboutSection = true, usePageBann
     <div className="sh-home">
       {usePageBanner ? (
         <>
-          <CinematicPageHero title="Our Village" crumbs={['Our Village']} />
+          <CinematicPageHero title="Our Village" crumbs={['Our Village']} imageKey="villagePageBanner" />
           <SpiritualHeroIntro />
         </>
       ) : (

@@ -95,7 +95,7 @@ export const JOURNEY_STAGES = [
     label: 'Discover',
     title: 'Begin Your Path',
     text: 'Explore the teachings of Vethathiri Maharishi and discover a way of living rooted in peace and awareness.',
-    image: img('banner1'),
+    image: img('discoverPath'),
   },
   {
     label: 'Practice',

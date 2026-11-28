@@ -36,8 +36,12 @@ export const GALLERY_ITEMS = [
   { file: 'sept-event-2025-2.jpg', cat: 'events', title: 'September Event 2025', label: 'Event Photos' },
   { file: 'sept-event-2025-3.jpg', cat: 'events', title: 'September Event 2025', label: 'Event Photos' },
   { file: 'sept-event-2025-1.jpg', cat: 'events', title: 'September Event 2025', label: 'Event Photos' },
+  { file: 'IMG_6472.JPG', cat: 'events', title: 'Community Photo 1', label: 'Community Photos' },
+  { file: 'IMG_6473.JPG', cat: 'events', title: 'Community Photo 2', label: 'Community Photos' },
+  { file: 'IMG_6474.JPG', cat: 'events', title: 'Community Photo 3', label: 'Community Photos' },
 ];
 
 export function gallerySrc(file) {
+  if (file.startsWith('IMG_')) return `/assets/images/vetham/contributed/${file}`;
   return `/assets/images/vetham/gallery/${file}`;
 }

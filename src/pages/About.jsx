@@ -12,7 +12,7 @@ export default function About() {
       <Helmet>
         <title>About Us – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="About Us" crumbs={['About Us']} />
+      <CinematicPageHero title="About Us" crumbs={['About Us']} imageKey="aboutPageBanner" />
 
       <div className="vx-page-content">
         <section className="vx-split-section sec-pad">

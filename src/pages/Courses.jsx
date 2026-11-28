@@ -22,7 +22,7 @@ export default function Courses() {
       <Helmet>
         <title>Courses – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Courses" crumbs={['Courses']} />
+      <CinematicPageHero title="Courses" crumbs={['Courses']} imageKey="coursesPageBanner" />
 
       <div className="vx-page-content">
       <section className="about-section sec-pad vx-course-types">

@@ -87,6 +87,7 @@ export default function LeadershipProfile() {
       <CinematicPageHero
         title="Gnana Rishi A S Rathakrishnan"
         crumbs={['Leadership', 'Gnana Rishi A S Rathakrishnan']}
+        imageKey="leaderProfilePageBanner"
       />
       <div className="vx-page-content">
         <section className="vx-section vx-section--soft vx-leader-profile">

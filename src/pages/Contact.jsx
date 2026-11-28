@@ -18,7 +18,7 @@ export default function Contact() {
       <Helmet>
         <title>Contact Us – {SITE.name}</title>
       </Helmet>
-      <CinematicPageHero title="Contact Us" crumbs={['Contact Us']} />
+      <CinematicPageHero title="Contact Us" crumbs={['Contact Us']} imageKey="contactPageBanner" />
 
       <div className="vx-page-content">
         <ContactInfoCards />
