@@ -1,0 +1,140 @@
+/* Shared responsive safeguards for every route. Keep this file last in index.html. */
+body.vx-site {
+  width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+}
+
+body.vx-site .vx-page-content,
+body.vx-site .vx-main,
+body.vx-site .vx-main > *,
+body.vx-site .vx-page-content > *,
+body.vx-site .auto-container,
+body.vx-site .container,
+body.vx-site .container-fluid {
+  min-width: 0;
+}
+
+body.vx-site .auto-container {
+  width: min(1140px, calc(100% - clamp(24px, 5vw, 64px)));
+  margin-inline: auto;
+}
+
+body.vx-site .vx-page-content :where(img, video, iframe, embed, object) {
+  max-width: 100%;
+}
+
+body.vx-site .vx-page-content :where(iframe, video) {
+  display: block;
+}
+
+body.vx-site .vx-page-content :where(h1, h2, h3, h4, h5, p, a, li, label, button, span) {
+  overflow-wrap: break-word;
+}
+
+body.vx-site .vx-page-content :where(.row, [class*="__grid"], [class*="-grid"], .grid) > * {
+  min-width: 0;
+}
+
+body.vx-site .vx-page-content :where(input, select, textarea, button) {
+  max-width: 100%;
+}
+
+body.vx-site .vx-page-content :where(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+  width: 100%;
+}
+
+body.vx-site .vx-page-content :where(table) {
+  max-width: 100%;
+}
+
+@media (min-width: 1600px) {
+  body.vx-site .vx-page-content > section > .auto-container,
+  body.vx-site .vx-page-content > .auto-container {
+    width: min(1320px, calc(100% - 96px));
+  }
+}
+
+@media (max-width: 1024px) {
+  body.vx-site .sec-pad {
+    padding-top: clamp(52px, 7vw, 76px);
+    padding-bottom: clamp(52px, 7vw, 76px);
+  }
+
+  body.vx-site .vx-page-content :where(.row) {
+    --bs-gutter-x: clamp(16px, 3vw, 28px);
+  }
+}
+
+@media (max-width: 767px) {
+  body.vx-site .auto-container {
+    width: calc(100% - 32px);
+  }
+
+  body.vx-site .sec-pad {
+    padding-top: clamp(44px, 10vw, 60px);
+    padding-bottom: clamp(44px, 10vw, 60px);
+  }
+
+  body.vx-site .sec-title :where(h1, h2) {
+    font-size: clamp(1.8rem, 7vw, 2.5rem);
+    line-height: 1.15;
+  }
+
+  body.vx-site .vx-page-content :where(.table-responsive) {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.vx-site .vx-page-content :where(.row) {
+    --bs-gutter-x: 20px;
+  }
+
+  body.vx-site .vx-purpose__item,
+  body.vx-site .vx-purpose__item:nth-child(even) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  body.vx-site .vx-purpose__item .vx-purpose__image,
+  body.vx-site .vx-purpose__item:nth-child(even) .vx-purpose__image {
+    order: 0;
+    width: 100%;
+    height: clamp(190px, 58vw, 300px);
+    border-radius: 18px 18px 4px 4px;
+  }
+
+  body.vx-site .vx-purpose__item .vx-purpose__image img {
+    width: 100%;
+    height: 100%;
+  }
+
+  body.vx-site .vx-purpose__item .vx-purpose__copy,
+  body.vx-site .vx-purpose__item:nth-child(even) .vx-purpose__copy {
+    order: 1;
+    width: 100%;
+    padding: 22px 4px 12px;
+    border: 0;
+  }
+
+  body.vx-site .vx-purpose__item .vx-purpose__text {
+    max-width: none;
+    font-size: clamp(1.05rem, 4.4vw, 1.25rem);
+    line-height: 1.55;
+  }
+}
+
+@media (max-width: 480px) {
+  body.vx-site .auto-container {
+    width: calc(100% - 24px);
+  }
+
+  body.vx-site .vx-page-content :where(.filter-btn, .vetham-gallery-filters button) {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  body.vx-site .vx-page-content :where(.form-group, .form-control) {
+    min-width: 0;
+  }
+}
