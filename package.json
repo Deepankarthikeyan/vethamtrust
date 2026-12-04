@@ -4,9 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "npm run optimize-images",
     "dev": "vite",
     "build": "vite build",
+    "prebuild": "npm run optimize-images",
     "preview": "vite preview",
+    "optimize-images": "node scripts/optimize-images.js",
     "download-images": "node scripts/download-images.js",
     "download-maharatri": "node scripts/download-maharatri-assets.js"
   },
@@ -20,6 +23,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "sharp": "^0.35.6",
     "vite": "^5.4.11",
     "vite-plugin-compression": "^0.5.1"
   }

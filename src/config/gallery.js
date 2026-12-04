@@ -42,6 +42,6 @@ export const GALLERY_ITEMS = [
 ];
 
 export function gallerySrc(file) {
-  if (file.startsWith('IMG_')) return `/assets/images/vetham/contributed/${file}`;
-  return `/assets/images/vetham/gallery/${file}`;
+  if (file.startsWith('IMG_')) return `/assets/images/vetham/contributed/${file}.webp`;
+  return `/assets/images/vetham/gallery/${file}.webp`;
 }

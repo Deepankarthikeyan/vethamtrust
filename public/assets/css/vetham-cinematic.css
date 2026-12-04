@@ -3301,6 +3301,16 @@ body.vx-inner .vetham-social-actions {
   display: block;
 }
 
+.vx-spirit-card__media--full-image {
+  aspect-ratio: 16 / 10;
+  background: #f0ebe3;
+}
+
+.vx-spirit-card__media--full-image img {
+  object-fit: cover;
+  object-position: top center;
+}
+
 .vx-spirit-card__body {
   padding: 20px 18px 22px;
   flex: 1;

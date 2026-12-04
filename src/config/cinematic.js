@@ -149,8 +149,8 @@ export const GALLERY_ITEMS = [
   { image: img('galleryPreview2'), title: 'Foundation Course', tag: 'Foundation Course' },
   { image: img('galleryPreview3'), title: 'Event Photos', tag: 'Event Photos' },
   { image: img('galleryPreview4'), title: 'Event Photos', tag: 'Event Photos' },
-  { image: img('about1'), title: 'Spiritual Village', tag: 'Village' },
-  { image: img('about2'), title: 'Meditation Hall', tag: 'Meditation' },
+  { image: img('gallerySpiritualVillage'), title: 'Spiritual Village', tag: 'Village' },
+  { image: img('galleryMeditationHall'), title: 'Meditation Hall', tag: 'Meditation' },
 ];
 
 export const EVENTS_LIST = [...UPCOMING_EVENTS, ...PAST_EVENTS.slice(0, 2)];

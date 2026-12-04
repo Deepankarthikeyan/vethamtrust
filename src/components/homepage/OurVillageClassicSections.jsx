@@ -9,7 +9,7 @@ const PROJECTS = [
     text: 'A peaceful retreat in Marisettipathi Village for meditation, health, and enlightenment near Coimbatore.',
   },
   {
-    image: 'projectRetirementRender',
+    image: 'villageAbout',
     title: 'Retirement Home for Elders',
     text: 'Building a retirement home where elders are cared for with dignity, love, and spiritual support.',
   },
@@ -28,6 +28,7 @@ const HIGHLIGHTS = [
   },
   {
     image: 'leader',
+    mediaClass: 'vx-spirit-card__media--full-image',
     title: 'Guided Leadership',
     text: "Our founders and trustees dedicate their lives to spreading Maharishi's teachings.",
   },
@@ -101,7 +102,7 @@ export default function OurVillageClassicSections() {
           <div className="vx-card-grid vx-card-grid--3">
             {HIGHLIGHTS.map((item) => (
               <article key={item.title} className="vx-spirit-card vx-spirit-card--text">
-                <figure className="vx-spirit-card__media">
+                <figure className={`vx-spirit-card__media${item.mediaClass ? ` ${item.mediaClass}` : ''}`}>
                   <LazyImage src={img(item.image)} alt={item.title} />
                 </figure>
                 <div className="vx-spirit-card__body">

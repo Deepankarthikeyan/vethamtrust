@@ -57,6 +57,8 @@ const catalog = {
   homeSectionFinalCta: [`${V}/home/sections/final-cta.png`],
   about1: [`${V}/village-about.jpg`],
   about2: [`${V}/meditation-hall.jpg`],
+  galleryMeditationHall: [`${V}/selected-6504-6527/img_6511.jpg`],
+  gallerySpiritualVillage: [`${V}/3d/IMG_2557.JPG.jpeg`],
   villageAbout: [`${V}/IMG_6475.JPG`],
   meditationHall: [`${V}/meditation-hall.jpg`],
   construction: [`${V}/construction.jpg`],
@@ -139,14 +141,25 @@ const catalog = {
   sidebarPost3: [`${V}/sidebar-post-3.jpg`],
 };
 
-const VETHAM_ASSET_VERSION = 'header-light-logo-v1';
+const VETHAM_ASSET_VERSION = 'optimized-images-v1';
+
+function optimizedSrc(src) {
+  const queryIndex = src.indexOf('?');
+  const pathname = queryIndex === -1 ? src : src.slice(0, queryIndex);
+  const query = queryIndex === -1 ? '' : src.slice(queryIndex);
+  if (!/\.(?:png|jpe?g)$/i.test(pathname)) return src;
+  return `${pathname}.webp${query}`;
+}
 
 export function img(key) {
   const entry = catalog[key];
   if (!entry) return '';
-  const src = entry[0];
+  const src = optimizedSrc(entry[0]);
   if (src.startsWith('/assets/images/vetham/')) {
-    return `${src}?v=${VETHAM_ASSET_VERSION}`;
+    const queryIndex = src.indexOf('?');
+    const pathname = queryIndex === -1 ? src : src.slice(0, queryIndex);
+    const query = queryIndex === -1 ? '' : src.slice(queryIndex);
+    return `${pathname}?v=${VETHAM_ASSET_VERSION}${query}`;
   }
   return src;
 }

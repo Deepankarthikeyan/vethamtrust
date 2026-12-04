@@ -5,3 +5,6 @@ dist/
 *.local
 .env
 .env.*
+public/**/*.jpg.webp
+public/**/*.jpeg.webp
+public/**/*.png.webp
