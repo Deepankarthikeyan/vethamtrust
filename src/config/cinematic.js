@@ -31,7 +31,7 @@ export const ABOUT_CHAPTERS = [
     num: '01',
     title: 'Origin',
     text: `${SITE.name} was founded in 2017, inspired by Yogiraj Vethathiri Maharishi, to carry forward a timeless vision of spiritual awakening in Coimbatore.`,
-    image: img('about1'),
+    image: img('chapterOrigin'),
   },
   {
     num: '02',
@@ -43,13 +43,13 @@ export const ABOUT_CHAPTERS = [
     num: '03',
     title: 'Service',
     text: 'Through yoga, meditation, satsang, and holistic teachings, the Trust guides individuals on paths of self-discovery and inner calm.',
-    image: img('about2'),
+    image: img('chapterService'),
   },
   {
     num: '04',
     title: 'Future',
     text: 'We are building Vethathiri Maharishi Spiritual Village — a peaceful retreat for meditation, health, and enlightenment in Marisettipathi.',
-    image: img('villagePlan'),
+    image: img('chapterFuture'),
   },
 ];
 
@@ -59,12 +59,18 @@ export const PURPOSE_STATEMENTS = [
   'Build a spiritual village where community, nature, and devotion come together.',
 ];
 
+export const PURPOSE_IMAGES = [
+  img('purposeImageOrigin'),
+  img('purposeImagePractice'),
+  img('purposeImageVillage'),
+];
+
 export const PROGRAMS = [
   {
     icon: 'fas fa-spa',
     title: 'Yoga & Meditation',
     text: 'Workshops, meditation sessions, and discourses guiding individuals on a path of self-discovery.',
-    image: img('galleryPreview1'),
+    image: img('purposeImagePractice'),
     href: '/courses',
   },
   {

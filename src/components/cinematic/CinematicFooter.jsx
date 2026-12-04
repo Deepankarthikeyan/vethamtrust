@@ -31,13 +31,13 @@ export default function CinematicFooter() {
           <div className="vx-footer__brand-col">
             <div className="vx-footer__logo">
               <picture className="vx-footer__logo-picture">
-                <source srcSet={logoWebp} type="image/webp" />
+                <source srcSet={logoWebp} type="image/png" />
                 <img
                   className="vx-footer__logo-banner"
                   src={logoPng}
                   alt={`${SITE.name} — Unified Divine Yoga`}
-                  width={1024}
-                  height={460}
+                  width={1600}
+                  height={900}
                   loading="lazy"
                   decoding="async"
                   sizes="(max-width: 768px) 72vw, 400px"

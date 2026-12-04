@@ -33,10 +33,10 @@ export default function About() {
               </div>
               <div className="vx-split-section__media vx-about-collage" aria-hidden="true">
                 <figure className="vx-about-collage__primary">
-                  <LazyImage src={img('about1')} alt="Community at the spiritual trust" />
+                  <LazyImage src={img('aboutStorySecondary')} alt="Vetham Kuzhumam Spiritual Trust campus" />
                 </figure>
                 <figure className="vx-about-collage__secondary">
-                  <LazyImage src={img('about2')} alt="Meditation hall" />
+                  <LazyImage src={img('aboutStoryPrimary')} alt="Vetham Kuzhumam Spiritual Trust campus" />
                 </figure>
               </div>
             </div>

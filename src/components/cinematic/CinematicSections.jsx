@@ -14,6 +14,7 @@ import {
   PHILOSOPHY,
   PHILOSOPHY_QUOTE,
   PROGRAMS,
+  PURPOSE_IMAGES,
   PURPOSE_STATEMENTS,
   SCROLL_QUOTES,
 } from '../../config/cinematic';
@@ -96,6 +97,7 @@ export function PhilosophySection() {
         <header className="vx-philosophy__head">
           <span className="vx-eyebrow">{PHILOSOPHY.eyebrow}</span>
           <p id="vx-philosophy-title" className="vx-philosophy__ribbon">{PHILOSOPHY.ribbon}</p>
+          <p className="vx-philosophy__lede">{PHILOSOPHY.lede}</p>
         </header>
 
         <div className="vx-philosophy__grid">
@@ -108,7 +110,6 @@ export function PhilosophySection() {
           </div>
 
           <div className="vx-philosophy__detail">
-            <p className="vx-philosophy__lede">{PHILOSOPHY.lede}</p>
             <ul className="vx-philosophy__pillars">
               {PHILOSOPHY.pillars.map((pillar, index) => (
                 <li key={pillar.title} className="vx-philosophy__pillar">
@@ -128,36 +129,6 @@ export function PhilosophySection() {
 }
 
 export function AboutHorizontalSection() {
-  const wrapRef = useRef(null);
-  const trackRef = useRef(null);
-
-  useEffect(() => {
-    if (!wrapRef.current || !trackRef.current) return undefined;
-    if (window.matchMedia('(max-width: 1024px)').matches) return undefined;
-
-    const track = trackRef.current;
-    const getScroll = () => track.scrollWidth - window.innerWidth + 100;
-
-    const ctx = gsap.context(() => {
-      gsap.to(track, {
-        x: () => -getScroll(),
-        ease: 'none',
-        scrollTrigger: {
-          trigger: wrapRef.current,
-          start: 'top top',
-          end: () => `+=${getScroll()}`,
-          pin: true,
-          pinReparent: true,
-          anticipatePin: 1,
-          scrub: 1,
-          invalidateOnRefresh: true,
-        },
-      });
-    }, wrapRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
     <section className="vx-chapters vx-section--soft" data-vx-section="3" aria-labelledby="vx-chapters-title">
       <div className="vx-container vx-chapters__intro">
@@ -169,9 +140,9 @@ export function AboutHorizontalSection() {
           Four milestones on the path from vision to village — each chapter of our story in Coimbatore and beyond.
         </p>
       </div>
-      <div className="vx-hscroll vx-hscroll--chapters" ref={wrapRef}>
+      <div className="vx-hscroll vx-hscroll--chapters">
         <div className="vx-hscroll__sticky">
-          <div className="vx-hscroll__track" ref={trackRef}>
+          <div className="vx-hscroll__track">
             {ABOUT_CHAPTERS.map((ch, i) => (
               <article
                 key={ch.num}
@@ -197,38 +168,24 @@ export function AboutHorizontalSection() {
 }
 
 export function PurposeSection() {
-  const [active, setActive] = useState(0);
-  const sectionRef = useRef(null);
-
-  useEffect(() => {
-    if (!sectionRef.current) return undefined;
-    if (window.matchMedia('(max-width: 1024px)').matches) return undefined;
-    const items = sectionRef.current.querySelectorAll('[data-purpose-item]');
-    const triggers = Array.from(items).map((item, i) => ScrollTrigger.create({
-      trigger: item,
-      start: 'top center',
-      end: 'bottom center',
-      onEnter: () => setActive(i),
-      onEnterBack: () => setActive(i),
-    }));
-    return () => triggers.forEach((t) => t.kill());
-  }, []);
-
   return (
-    <section className="vx-section vx-section--dark" data-vx-section="4" ref={sectionRef}>
+    <section className="vx-section vx-section--dark" data-vx-section="4">
       <div className="vx-container vx-purpose">
-        <div className="vx-purpose__sticky">
-          <span className="vx-eyebrow">Our Purpose</span>
+        <header className="vx-purpose__intro">
+          <span className="vx-eyebrow vx-eyebrow--orange">Our Purpose</span>
           <h2 className="vx-title-lg">Why We Exist</h2>
-          <div className="vx-purpose__visual" style={{ marginTop: 32 }}>
-            <img src={ABOUT_CHAPTERS[active]?.image || ABOUT_CHAPTERS[0].image} alt="" />
-          </div>
-        </div>
+        </header>
         <div className="vx-purpose__list">
           {PURPOSE_STATEMENTS.map((text, i) => (
-            <div key={i} className={`vx-purpose__item${active === i ? ' is-active' : ''}`} data-purpose-item>
-              <p className="vx-text vx-purpose__text">{text}</p>
-            </div>
+            <article key={i} className="vx-purpose__item">
+              <div className="vx-purpose__image">
+                <img src={PURPOSE_IMAGES[i]} alt="" loading="lazy" />
+              </div>
+              <div className="vx-purpose__copy">
+                <span className="vx-purpose__num">0{i + 1}</span>
+                <p className="vx-text vx-purpose__text">{text}</p>
+              </div>
+            </article>
           ))}
         </div>
       </div>
@@ -241,7 +198,7 @@ export function ProgramsSection() {
     <section className="vx-section vx-section--soft" data-vx-section="5">
       <div className="vx-container">
         <div style={{ marginBottom: 48 }}>
-          <span className="vx-eyebrow">Programs & Services</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Programs & Services</span>
           <h2 className="vx-title-lg">Paths to Inner Peace</h2>
         </div>
         <div className="vx-programs__grid">
@@ -282,7 +239,7 @@ export function JourneySection() {
     <section className="vx-section vx-section--dark" data-vx-section="6" ref={sectionRef}>
       <div className="vx-container">
         <div style={{ marginBottom: 48 }}>
-          <span className="vx-eyebrow">The Journey</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">The Journey</span>
           <h2 className="vx-title-lg">Discover → Practice → Transform → Serve</h2>
         </div>
         <div className="vx-journey">
@@ -330,7 +287,7 @@ export function FounderSection() {
           <img src={FOUNDER.image} alt={leaderDisplayName(FOUNDER)} loading="lazy" />
         </div>
         <div>
-          <span className="vx-eyebrow">Spiritual Master</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Spiritual Master</span>
           <h2 className="vx-title-lg">{leaderDisplayName(FOUNDER)}</h2>
           <p className="vx-text" style={{ marginTop: 8, color: 'var(--vx-gold)' }}>{FOUNDER.role} · Since {FOUNDER.since}</p>
           <p className="vx-text" style={{ marginTop: 20 }}>{FOUNDER.bio}</p>
@@ -387,7 +344,7 @@ export function ImpactSection() {
     <section className="vx-section vx-section--dark" data-vx-section="9">
       <div className="vx-container">
         <div style={{ textAlign: 'center', marginBottom: 56 }}>
-          <span className="vx-eyebrow">Our Impact</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Our Impact</span>
           <h2 className="vx-title-lg">Touching Lives Across the Globe</h2>
         </div>
         <div className="vx-impact__grid">
@@ -466,7 +423,7 @@ export function GallerySection() {
     <section className="vx-section vx-section--soft vx-gallery-section" data-vx-section="10">
       <div className="vx-container">
         <div style={{ marginBottom: 48 }}>
-          <span className="vx-eyebrow">Gallery</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Gallery</span>
           <h2 className="vx-title-lg">Spiritual Moments & Community Events</h2>
         </div>
         <div className="vx-gallery-masonry vx-gallery-masonry--home">
@@ -518,7 +475,7 @@ export function EventsSection() {
     <section className="vx-section vx-section--dark" data-vx-section="11">
       <div className="vx-container vx-events">
         <div className="vx-events__sticky">
-          <span className="vx-eyebrow">Events</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Events</span>
           <h2 className="vx-title-lg">Upcoming Events & Programs</h2>
           <p className="vx-text" style={{ marginTop: 16 }}>Join our spiritual programs, courses, and community gatherings in Coimbatore and online.</p>
           <MagneticButton to="/events" className="vx-btn vx-btn--ghost" style={{ marginTop: 24 }}>View All Events</MagneticButton>
@@ -551,7 +508,7 @@ export function DonationSection() {
       <div className="vx-donate-cta__bg" style={{ backgroundImage: `url(${DONATION_CTA.image})` }} />
       <div className="vx-donate-cta__overlay" />
       <div className="vx-donate-cta__content">
-        <span className="vx-eyebrow">Support the Mission</span>
+        <span className="vx-eyebrow vx-eyebrow--orange">Support the Mission</span>
         <h2 className="vx-title-lg">{DONATION_CTA.headline}</h2>
         <p className="vx-text" style={{ margin: '20px auto 32px', maxWidth: 560 }}>{DONATION_CTA.text}</p>
         <MagneticButton to="/donate">Support the Mission</MagneticButton>
@@ -565,7 +522,7 @@ export function ContactSection() {
     <section className="vx-section vx-section--soft" data-vx-section="13">
       <div className="vx-container vx-contact-teaser">
         <div>
-          <span className="vx-eyebrow">Contact</span>
+          <span className="vx-eyebrow vx-eyebrow--orange">Contact</span>
           <h2 className="vx-title-lg">Visit Us in Coimbatore</h2>
           <div style={{ marginTop: 32 }}>
             <div className="vx-contact-item">

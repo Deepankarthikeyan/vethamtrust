@@ -21,7 +21,7 @@ const Donate = lazy(() => import('./pages/Donate'));
 function PageLoader() {
   return (
     <div className="vx-section" style={{ minHeight: '24vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-      <img src="/assets/images/vetham/logo.png" alt="" width={48} height={48} style={{ opacity: 0.5 }} />
+      <img src="/assets/images/vetham/logo-org.png" alt="" width={48} height={48} style={{ opacity: 0.5 }} />
     </div>
   );
 }
