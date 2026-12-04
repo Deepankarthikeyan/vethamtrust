@@ -8,7 +8,7 @@ const catalog = {
   logoFooterBrand: [`${V}/logo-fnt.png`],
   logoFooterWebp: [`${V}/logo-fnt.png`],
   logoFooterPng: [`${V}/logo-fnt.png`],
-  favicon: [`${V}/logo-org.png`],
+  favicon: [`${V}/favicon.png`],
   chapterOrigin: [`${V}/IMG_6525.JPG`],
   chapterService: [`${V}/IMG_6513.JPG`],
   chapterFuture: [`${V}/IMG_6481.JPG`],
