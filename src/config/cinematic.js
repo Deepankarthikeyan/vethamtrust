@@ -77,7 +77,7 @@ export const PROGRAMS = [
     icon: 'fas fa-tree',
     title: 'Spiritual Village',
     text: 'Building Vethathiri Maharishi Spiritual Village — a peaceful retreat for meditation and enlightenment.',
-    image: img('villagePlan'),
+    image: img('villageProgramRender'),
     href: '/our-village',
   },
   {
@@ -113,13 +113,13 @@ export const JOURNEY_STAGES = [
     label: 'Transform',
     title: 'Inner Change',
     text: 'Through self-realization and holistic teachings, transform stress into serenity and confusion into clarity.',
-    image: img('meditationHall'),
+    image: img('aboutStoryPrimary'),
   },
   {
     label: 'Serve',
     title: 'Community & Village',
     text: 'Join hands in building the spiritual village vision — serving elders, community, and the path of peace.',
-    image: img('construction'),
+    image: img('projectVillageRender'),
   },
 ];
 

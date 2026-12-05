@@ -66,6 +66,7 @@ const catalog = {
   projectRetirementRender: [`${V}/3d/IMG_2545.JPG.jpeg`],
   projectVillageRender: [`${V}/3d/IMG_2548.JPG.jpeg`],
   projectMeditationRender: [`${V}/3d/IMG_2553.JPG.jpeg`],
+  villageProgramRender: [`${V}/3d/IMG_2556.JPG.jpeg`],
   villagePlanHighlight: [`${V}/3d/IMG_2546.JPG.jpeg`],
   villageHistoryRender: [`${V}/IMG_6525.JPG`],
   history: [`${V}/history.jpg`],

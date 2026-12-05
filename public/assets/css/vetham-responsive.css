@@ -48,6 +48,45 @@ body.vx-site .vx-page-content :where(table) {
   max-width: 100%;
 }
 
+body.vx-home .vx-philosophy__ribbon {
+  font-family: var(--vx-font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: normal;
+  color: #000;
+}
+
+body.vx-home .vx-purpose__item:not(:last-child) {
+  position: relative;
+  padding-bottom: clamp(38px, 5vw, 64px);
+  border-bottom: 0;
+}
+
+body.vx-home .vx-purpose__item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 10%;
+  bottom: 20px;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--vx-primary) 20%, var(--vx-gold) 50%, var(--vx-primary) 80%, transparent);
+}
+
+body.vx-home .vx-purpose__item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 16px;
+  width: 10px;
+  height: 10px;
+  transform: translateX(-50%) rotate(45deg);
+  border: 2px solid var(--vx-primary);
+  background: var(--vx-bg);
+  box-shadow: 0 0 0 4px var(--vx-bg);
+}
+
 @media (min-width: 1600px) {
   body.vx-site .vx-page-content > section > .auto-container,
   body.vx-site .vx-page-content > .auto-container {
@@ -63,6 +102,30 @@ body.vx-site .vx-page-content :where(table) {
 
   body.vx-site .vx-page-content :where(.row) {
     --bs-gutter-x: clamp(16px, 3vw, 28px);
+  }
+
+  body.vx-home .vx-events__sticky {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  body.vx-home .vx-events > div:not(.vx-events__sticky) {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.vx-home .vx-event-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: clamp(18px, 4vw, 28px);
+  }
+
+  body.vx-home .vx-event-card__date {
+    writing-mode: horizontal-tb;
+    transform: none;
+    align-self: start;
   }
 }
 
@@ -88,6 +151,45 @@ body.vx-site .vx-page-content :where(table) {
 
   body.vx-site .vx-page-content :where(.row) {
     --bs-gutter-x: 20px;
+  }
+
+  body.vx-home .vx-hero {
+    height: calc(100svh - var(--vx-header-h));
+    min-height: min(560px, calc(100svh - var(--vx-header-h)));
+  }
+
+  body.vx-home .vx-hero__bg {
+    background-size: cover;
+    background-position: center 42%;
+  }
+
+  body.vx-home .vx-hero__shell {
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+    margin-bottom: 16px;
+  }
+
+  body.vx-home .vx-hero__content {
+    width: 100%;
+    max-width: 38rem;
+    padding-left: clamp(14px, 4vw, 20px);
+    gap: clamp(14px, 2.5vh, 22px);
+  }
+
+  body.vx-inner .vx-page-hero {
+    min-height: clamp(270px, 42svh, 360px);
+    padding: calc(var(--vx-header-h) + 28px) 0 36px !important;
+    background-position: center;
+  }
+
+  body.vx-inner .vx-page-hero .vx-title-xl {
+    font-size: clamp(2.25rem, 9vw, 3.5rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  body.vx-inner .vx-page-hero .vx-eyebrow {
+    font-size: clamp(0.65rem, 2.8vw, 0.75rem);
+    letter-spacing: 0.12em;
   }
 
   body.vx-site .vx-purpose__item,
