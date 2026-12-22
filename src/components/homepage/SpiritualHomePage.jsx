@@ -75,17 +75,24 @@ function SpiritualFullHero() {
   );
 }
 
-export default function SpiritualHomePage({ showAboutSection = true, usePageBanner = false }) {
+export default function SpiritualHomePage({
+  showAboutSection = true,
+  usePageBanner = false,
+  hideHeader = false,
+  showVillageIntro = false,
+}) {
   return (
     <div className="sh-home">
-      {usePageBanner ? (
+      {!hideHeader && usePageBanner ? (
         <>
           <CinematicPageHero title="Our Village" crumbs={['Our Village']} imageKey="villagePageBanner" />
           <SpiritualHeroIntro />
         </>
-      ) : (
+      ) : !hideHeader ? (
         <SpiritualFullHero />
-      )}
+      ) : null}
+
+      {hideHeader && showVillageIntro ? <SpiritualHeroIntro /> : null}
 
       {showAboutSection ? <SpiritualAboutSection /> : null}
 

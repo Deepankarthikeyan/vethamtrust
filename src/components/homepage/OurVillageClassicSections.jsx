@@ -82,14 +82,14 @@ export default function OurVillageClassicSections() {
             <h2>Support Our Spiritual Village</h2>
           </div>
           <div className="vx-card-grid vx-card-grid--3">
-            {PROJECTS.map((p) => (
-              <article key={p.title} className="vx-spirit-card">
+            {PROJECTS.map((project) => (
+              <article key={project.title} className="vx-spirit-card">
                 <figure className="vx-spirit-card__media">
-                  <LazyImage src={img(p.image)} alt="" />
+                  <LazyImage src={img(project.image)} alt="" />
                 </figure>
                 <div className="vx-spirit-card__body">
-                  <h3>{p.title}</h3>
-                  <p>{p.text}</p>
+                  <h3>{project.title}</h3>
+                  <p>{project.text}</p>
                 </div>
               </article>
             ))}
